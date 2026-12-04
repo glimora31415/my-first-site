@@ -1,0 +1,37 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>My Website</title>
+        <style>
+            body {
+                background-color: lightblue;
+            }
+            h1 {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>I made this website in HTML!</h1><br><br>
+        <script>
+            let your_name;
+            function storeName() {
+                your_name = prompt("What's your name?");
+            }
+            function greet(name) {
+                alert(`Hello, ${name}!`);
+            }
+        </script>
+        <button onclick="storeName()">Input your name here</button><br><br>
+        <button onclick="greet(your_name)">Click me</button><br><br>
+        <a href="https://www.youtube.com/watch?v=_GTMOmRrqkU"><i>HTML tutorial</i></a><br><br>
+        <img src="https://t3.ftcdn.net/jpg/03/21/24/30/360_F_321243084_GstfWflk1eTLlzUdRZ5mjoP5IG1iCc8J.jpg" alt="HTML, CSS, and JS logos"><br><br>
+        <form action="my_first_site.html" method="get">
+            <input type="text" name="liked" placeholder="Did you like my website?">
+            <button type="submit">Submit</button>
+        </form>
+        <p>Thank you for visiting my website!<br>
+        If you want to see the HTML code of this website then press ctrl+U</p>
+        <a href="my_first_site2.html"><button>Here's the second page of my website</button></a>
+    </body>
+</html>
